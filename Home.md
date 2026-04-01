@@ -5,7 +5,7 @@ Bem-vindo à base de conhecimento do sistema **Sysmart**.
 ---
 
 ## 📄 Manual
-- [Abrir Manual em PDF](https://sysmart-sistemas.github.io/Base_de_conhecimento_Sysmart/.*.)
+- [Abrir Manual em PDF](https://sysmart-sistemas.github.io/Base_de_conhecimento_Sysmart/pdf/*.*)
 
 ---
 
