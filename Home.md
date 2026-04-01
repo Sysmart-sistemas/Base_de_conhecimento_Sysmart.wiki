@@ -5,7 +5,7 @@ Bem-vindo à base de conhecimento do sistema **Sysmart**.
 ---
 
 ## 📄 Manual
-- [Abrir Manual em PDF](https://github.com/SEU-USUARIO/SEU-REPO/blob/main/static/pdf/*.pdf)
+- [Abrir Manual em PDF](https://github.com/SEU-USUARIO/SEU-REPO/blob/main/static/pdf)
 
 ---
 
