@@ -1,32 +1,21 @@
-# 📚 Central de Conhecimento - Sysmart
+# 📚 Central de Conhecimento Sysmart
 
-Bem-vindo à base de conhecimento do sistema **Sysmart**.
+Sistema oficial de documentação e suporte.
 
----
-
-## 📄 Manual
-- [Abrir Manual em PDF](https://sysmart-sistemas.github.io/Base_de_conhecimento_Sysmart/)
+👉 Aqui você encontra manuais, processos e soluções rápidas.
 
 ---
 
-## 📘 Áreas do Sistema
+## 🚀 Acesso rápido
 
-### 👥 Cadastro
-- [[Cadastro de Clientes]]
-
-### 💰 Financeiro
-- [[Financeiro]]
-
-### 📊 Relatórios
-- [[Relatórios]]
+- 📄 [[Manual]]
+- 👥 [[Cadastro de Clientes]]
+- 💰 [[Financeiro]]
+- 📊 [[Relatórios]]
+- ⚠️ [[Erros Comuns]]
 
 ---
 
-## ⚠️ Suporte
-- [[Erros Comuns]]
+## 📌 Objetivo
 
----
-
-## 📌 Dicas
-- Use a busca do GitHub 🔍
-- Atualize sempre que aprender algo novo
+Centralizar todo conhecimento do sistema Sysmart em um único lugar, facilitando suporte e treinamento.
