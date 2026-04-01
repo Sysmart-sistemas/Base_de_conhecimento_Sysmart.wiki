@@ -31,7 +31,9 @@ Bem-vindo à base de conhecimento do sistema **Sysmart**.
 
 ---
 
-## 📌 Dicas
-- 🔍 Use a busca do GitHub para encontrar páginas rapidamente
-- 🧠 Atualize a documentação sempre que aprender algo novo
-- 📁 Mantenha os conteúdos organizados por área
+### 📌 Dicas
+🔍 Use a busca do GitHub para encontrar páginas rapidamente
+🧠 Atualize a documentação sempre que aprender algo novo
+📁 Mantenha os conteúdos organizados por área
+📩 Sempre que houver um novo conteúdo, encaminhe para o e-mail suporte1@tgmaq.com.br
+ para que ele seja adicionado ao guia de conhecimento
