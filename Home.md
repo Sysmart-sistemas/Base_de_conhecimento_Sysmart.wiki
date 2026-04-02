@@ -1,6 +1,4 @@
-# 📚 Central de Conhecimento - Sysmart
-
-Bem-vindo à base de conhecimento do sistema **Sysmart**.
+# 📚 Bem-vindo à base de conhecimento do **Sysmart** **Sistemas**.
 
 ---
 
